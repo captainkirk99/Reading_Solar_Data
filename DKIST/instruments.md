@@ -64,7 +64,7 @@ European Solar Telescope are part of its long-term vision.
 | Cryo-NIRSP | Cryogenic IR spectropolarimeter (coronal) | ~1000-5000 nm | FITS + ASDF | Smaller volumes, tens of GB per program |
 
 Notes: DKIST level-1 data are distributed through the DKIST Data Center
-(data.dkist.nso.edu) as FITS files bundled with ASDF-based metadata. Search
+(https://dkist.data.nso.edu/) as FITS files bundled with ASDF-based metadata. Search
 and retrieval is via the DKIST API / Globus / `dkist` Python package
 (`dkist` + `sunpy`/`ndcube` ecosystem). Facility data are public after a
 proprietary period.

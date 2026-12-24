@@ -42,6 +42,7 @@ CHAPTERS: list[str | tuple[str, list[str]]] = [
     "book/dedication.md",
     "book/foreword.md",
     "book/toc.md",
+    "Intro/intro.md",
     ("DKIST/instruments.md", [
         "DKIST/VBI/VBI_data.md",
         "DKIST/ViSP/ViSP_data.md",
@@ -93,6 +94,7 @@ MARKDOWN_FILES = [path for path, _ in _flatten_chapters(CHAPTERS)]
 # Manuscript source directories checked by the built-in spellcheck step.
 SPELLCHECK_DIRS = [
     "book",
+    "Intro",
     "DKIST",
     "GREGOR",
     "Goode_Solar_Telescope",
@@ -504,7 +506,7 @@ def _quick_file_list(
     result: list[tuple[str, bool]] = []
     seen_mission = False
     for path, is_section in files:
-        if path.startswith("book/"):
+        if path.startswith(("book/", "Intro/")):
             result.append((path, is_section))
             continue
         if not is_section:
