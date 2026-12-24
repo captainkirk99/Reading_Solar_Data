@@ -1,10 +1,10 @@
-## Earth Observation in Practice
+## Reading Solar Data
 
 
 
 
 
-### A Mission-by-Mission Guide to Reading Satellite Data with NetCDF and Python
+### A Telescope-by-Telescope Guide to Reading Ground-Based Solar Data with Python
 
 
 

@@ -39,13 +39,13 @@ Use this skill when you need to:
 
 To get the best output, provide any of the following you already have:
 
-1. **Book title and subtitle** — `Earth Observation in Practice: A Mission-by-Mission Guide to Reading Satellite Data with NetCDF and Python`
-2. **Target audience** — e.g., data scientists, GIS analysts, Earth-science students, remote-sensing beginners, environmental researchers, educators, space-tech enthusiasts.
-3. **Core promise / transformation** — What will the reader be able to do after reading?
-4. **Key topics covered** — missions, instruments, data formats, processing pipelines, tools, use cases.
-5. **Tone** — academic, practical, tutorial-style, inspiring, business-focused, etc.
-6. **Competing or comparable books** — titles the reader might also consider.
-7. **Author credentials** — only include if they strengthen trust.
+1. **Book title and subtitle**: `Earth Observation in Practice: A Mission-by-Mission Guide to Reading Satellite Data with NetCDF and Python`
+2. **Target audience**: e.g., data scientists, GIS analysts, Earth-science students, remote-sensing beginners, environmental researchers, educators, space-tech enthusiasts.
+3. **Core promise / transformation**: What will the reader be able to do after reading?
+4. **Key topics covered**: missions, instruments, data formats, processing pipelines, tools, use cases.
+5. **Tone**: academic, practical, tutorial-style, inspiring, business-focused, etc.
+6. **Competing or comparable books**: titles the reader might also consider.
+7. **Author credentials**: only include if they strengthen trust.
 
 If you do not supply some of these, I will infer reasonable defaults for the Earth-observation niche.
 
@@ -53,12 +53,12 @@ If you do not supply some of these, I will infer reasonable defaults for the Ear
 
 A strong KDP description follows this structure:
 
-1. **Hook (1-2 sentences)** — Open with the reader’s pain, curiosity, or ambition. Use the second person.
-2. **Problem / Opportunity** — Describe the gap: why existing resources are too hard, too scattered, or too theoretical.
-3. **Solution / Book Promise** — State what this book delivers and how it is different.
-4. **What’s Inside** — 3-5 concrete takeaways or sections, framed as benefits.
-5. **Social Proof or Authority (optional)** — Mention credentials, endorsements, or real-world impact.
-6. **Call to Action** — Invite the reader to buy, browse, or start now.
+1. **Hook (1-2 sentences)**: Open with the reader’s pain, curiosity, or ambition. Use the second person.
+2. **Problem / Opportunity**: Describe the gap: why existing resources are too hard, too scattered, or too theoretical.
+3. **Solution / Book Promise**: State what this book delivers and how it is different.
+4. **What’s Inside**: 3-5 concrete takeaways or sections, framed as benefits.
+5. **Social Proof or Authority (optional)**: Mention credentials, endorsements, or real-world impact.
+6. **Call to Action**: Invite the reader to buy, browse, or start now.
 
 Keep the description scannable: short paragraphs, bullet points if helpful, and benefit-led language.
 
@@ -70,7 +70,7 @@ Amazon indexes backend keywords for search, but each slot is short. Strategy:
 - **Do not repeat** title/subtitle words or words from other keyword slots.
 - **Think like the reader**: what would they type into Amazon search?
 - **Mix categories**: subject terms, format terms, tool/ecosystem terms, use-case terms, audience terms.
-- **Avoid competitor names, misleading claims, or adult content** — KDP can suppress listings for policy violations.
+- **Avoid competitor names, misleading claims, or adult content**: KDP can suppress listings for policy violations.
 - **Prefer US spelling** for the largest marketplace unless the edition is UK-specific.
 
 ## Output Format
@@ -100,7 +100,7 @@ Brief notes on why the wording and keywords were chosen, plus any alternatives t
 
 > Satellites are photographing Earth every day, generating vast archives of free data that can reveal forests, floods, cities, crops, and climate shifts in near real time. Yet most researchers, developers, and curious readers never tap that power because the data feels locked behind complex portals, unfamiliar formats, and scientific jargon.
 >
-> *Earth Observation in Practice* closes that gap. This practical guide shows you how to find, download, and use data from major Earth observation missions — Landsat, Sentinel, MODIS, SWOT, and more — without needing a PhD in remote sensing.
+> *Earth Observation in Practice* closes that gap. This practical guide shows you how to find, download, and use data from major Earth observation missions (Landsat, Sentinel, MODIS, SWOT, and more) without needing a PhD in remote sensing.
 >
 > Inside, you’ll learn how to:
 > - Navigate open data portals and pick the right mission for your question.
